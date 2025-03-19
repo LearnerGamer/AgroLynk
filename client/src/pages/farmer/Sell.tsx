@@ -240,7 +240,8 @@ export default function FarmerSell() {
   }
 
   // Get byproducts based on the selected crop
-  const availableByproducts = queryParams?.crop ? byproducts[queryParams.crop] || [] : [];
+  const cropValue = form.watch('crop');
+  const availableByproducts = cropValue ? byproducts[cropValue] || [] : [];
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">

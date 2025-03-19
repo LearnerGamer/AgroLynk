@@ -97,7 +97,7 @@ const qualityGrades: Record<QualityGrade, { name: string; priceMultiplier: numbe
 
 export default function CompanyBuy() {
   const [selectedCrop, setSelectedCrop] = useState<CropInfo | null>(null);
-  const [selectedGrade, setSelectedGrade] = useState<string | null>(null);
+  const [selectedGrade, setSelectedGrade] = useState<QualityGrade | null>(null);
   const [isOrdering, setIsOrdering] = useState(false);
   const [orderPlaced, setOrderPlaced] = useState(false);
   
@@ -106,7 +106,7 @@ export default function CompanyBuy() {
     defaultValues: {
       crop: "",
       quantity: undefined,
-      gradeQuality: "",
+      gradeQuality: undefined,
     },
   });
 
@@ -142,8 +142,8 @@ export default function CompanyBuy() {
     setSelectedCrop(cropsData[watchedCrop]);
   }
 
-  if (watchedGrade !== selectedGrade) {
-    setSelectedGrade(watchedGrade);
+  if (watchedGrade !== selectedGrade && watchedGrade) {
+    setSelectedGrade(watchedGrade as QualityGrade);
   }
 
   const orderTotal = calculateTotal();
