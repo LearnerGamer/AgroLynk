@@ -79,11 +79,7 @@ export default function Home() {
       {/* Hero Section */}
       <div className="relative">
         <div className="absolute inset-0 bg-gradient-to-r from-black/60 to-black/30 z-10" />
-        <img
-          className="absolute inset-0 w-full h-full object-cover object-center"
-          src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1932&q=80"
-          alt="Farm field at sunset"
-        />
+        <div className="absolute inset-0 w-full h-full bg-gradient-to-br from-primary/20 to-neutral-900"></div>
         <div className="relative z-20 max-w-7xl mx-auto px-4 py-32 sm:px-6 sm:py-40 lg:px-8">
           <div className="max-w-2xl">
             <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl drop-shadow-lg">
@@ -190,20 +186,19 @@ export default function Home() {
             </div>
             <div className="mt-10 lg:mt-0 lg:col-span-1">
               <div className="card-agrarian overflow-hidden shadow-2xl rounded-2xl">
-                <img 
-                  src="https://images.unsplash.com/photo-1591944489932-29b1b66df71e?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1932&q=80" 
-                  alt="Crop byproducts" 
-                  className="w-full h-auto object-cover rounded-t-xl"
-                />
-                <div className="p-6 bg-card">
-                  <h3 className="text-xl font-bold mb-2">Byproduct Price Trends</h3>
-                  <p className="text-sm text-gray-500 dark:text-gray-400 mb-4">
-                    Market prices for agricultural byproducts over the past 6 months
-                  </p>
-                  <div className="h-64 bg-accent/30 rounded-lg flex items-center justify-center">
-                    <p className="text-center text-gray-500 dark:text-gray-400">
-                      [Interactive price chart visualization will appear here]
-                    </p>
+                <div className="p-8 bg-card flex items-center justify-center">
+                  <div className="relative w-full aspect-video overflow-hidden rounded-lg">
+                    <div className="absolute inset-0 bg-gradient-to-br from-primary/30 to-primary/5 rounded-lg"></div>
+                    <div className="relative z-10 flex flex-col items-center justify-center h-full text-center p-6">
+                      <div className="w-16 h-16 mb-4 rounded-full bg-primary/20 flex items-center justify-center">
+                        <Leaf className="h-8 w-8 text-primary" />
+                      </div>
+                      <h3 className="text-xl font-bold mb-2">Sustainable Agriculture</h3>
+                      <p className="text-gray-500 dark:text-gray-400 max-w-md">
+                        Our platform helps reduce agricultural waste by connecting farmers with buyers 
+                        interested in crop byproducts, promoting sustainability in farming practices.
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>
