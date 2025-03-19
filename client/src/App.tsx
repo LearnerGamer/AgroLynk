@@ -10,6 +10,8 @@ import FarmerOptions from "@/pages/farmer/Options";
 import FarmerBuy from "@/pages/farmer/Buy";
 import FarmerSell from "@/pages/farmer/Sell";
 import CompanyOptions from "@/pages/company/Options";
+import CompanyBuy from "@/pages/company/Buy";
+import CompanySell from "@/pages/company/Sell";
 import NotFound from "@/pages/not-found";
 
 function App() {
@@ -23,6 +25,8 @@ function App() {
           <Route path="/farmer/buy" component={FarmerBuy} />
           <Route path="/farmer/sell" component={FarmerSell} />
           <Route path="/company/options" component={CompanyOptions} />
+          <Route path="/company/buy" component={CompanyBuy} />
+          <Route path="/company/sell" component={CompanySell} />
           <Route component={NotFound} />
         </Switch>
       </MainLayout>
