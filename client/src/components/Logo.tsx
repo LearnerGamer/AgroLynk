@@ -20,7 +20,7 @@ export default function Logo({ size = "medium", className = "" }: LogoProps) {
 
   return (
     <Link href="/">
-      <a className={`flex items-center ${className}`}>
+      <div className={`flex items-center ${className} cursor-pointer`}>
         <svg
           className={`${sizeClasses[size]} text-primary`}
           fill="currentColor"
@@ -31,7 +31,7 @@ export default function Logo({ size = "medium", className = "" }: LogoProps) {
         <span className={`ml-2 ${textClasses[size]} font-bold text-primary`}>
           AgroLynk
         </span>
-      </a>
+      </div>
     </Link>
   );
 }
